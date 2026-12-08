@@ -1,0 +1,114 @@
+{
+  "version": 2,
+  "exportedAt": "2026-12-08T16:01:58.586Z",
+  "card": {
+    "genInfo": {
+      "prefix": null,
+      "fname": "Molly",
+      "lname": "Brown",
+      "pronouns": null,
+      "name": null,
+      "title": "Court Appointed Special Advocate",
+      "biz": "CASA for Kids, Inc.",
+      "desc": null,
+      "key": null,
+      "fp": null,
+      "tracker": null,
+      "fontLink": null,
+      "fontCss": null,
+      "street": "405 W Greenlawn Ave Ste 400 A, ",
+      "city": "Lansing",
+      "state": "MI",
+      "postal": "48910",
+      "country": "USA",
+      "beforeTextLink": null,
+      "linkedText": null,
+      "url": null,
+      "seoTitle": null,
+      "metaDescription": null,
+      "customFavi": null,
+      "shareImg": null,
+      "bookMarkImg": null,
+      "bookMarkTitle": null,
+      "metaName": null,
+      "metaContent": null,
+      "metaURL": null
+    },
+    "colors": {
+      "logoBg": {
+        "color": "#9ec0e8",
+        "openPalette": false
+      },
+      "mainBg": {
+        "color": "#9ec0e8",
+        "openPalette": false
+      },
+      "buttonBg": {
+        "color": "#00447c",
+        "openPalette": false
+      },
+      "cardBg": {
+        "color": "#E5E7EB",
+        "openPalette": false
+      }
+    },
+    "hostedURL": "",
+    "footerCredit": true,
+    "footerCreditCustom": false,
+    "logoOrHeader": true,
+    "customFavicon": false,
+    "shareImage": false,
+    "seoOpti": true,
+    "seoOptimization": false,
+    "metaData": false,
+    "simplifyCard": false,
+    "isFeaturedOn": false,
+    "customFavi": true,
+    "bookMarkImg": null,
+    "bookMarkImage": false,
+    "bookMarkTitle": false,
+    "shareImg": null,
+    "images": {
+      "logo": null,
+      "photo": {
+        "file": "photo.jpeg",
+        "ext": "jpeg",
+        "mime": "image/jpeg"
+      },
+      "cover": {
+        "file": "cover.png",
+        "ext": "png",
+        "mime": "image/png"
+      },
+      "icon": null
+    },
+    "primaryActions": [
+      {
+        "name": "website",
+        "placeholder": "https://example.com",
+        "value": "https://casaforkidsinc.org/",
+        "label": "Your Website URL"
+      },
+      {
+        "name": "email",
+        "href": "mailto:",
+        "placeholder": "info@example.com",
+        "value": "mollybrown@casaforkidsinc.org",
+        "label": "Your Email Address"
+      }
+    ],
+    "secondaryActions": [],
+    "featured": [
+      {
+        "title": "",
+        "content": [
+          {
+            "label": "🔗 See Socials 📱",
+            "link": "https://bio.site/casaforkidsinc",
+            "contentType": "customButton"
+          }
+        ]
+      }
+    ]
+  }
+}
