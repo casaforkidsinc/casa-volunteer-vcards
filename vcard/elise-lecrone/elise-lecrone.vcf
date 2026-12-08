@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:LeCrone;Elise;;;
+FN;CHARSET=UTF-8:Elise LeCrone
+ORG:CASA for Kids\, Inc.
+TITLE:Court Appointed Special Advocate
+ADR;TYPE=WORK:;;405 W. Greenlawn Suit 400;Lansing;MI;48910;USA
+EMAIL;TYPE=WORK:eliseberry@casaforkidsinc.org
+URL:https://casaforkidsinc.org/
+END:VCARD
